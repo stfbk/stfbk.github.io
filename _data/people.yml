@@ -640,7 +640,7 @@
   name: Jordi
   surname: Guijarro
   affiliations:
-    - role:  Principal Technologist for Cloud-Edge Innovation
+    - role: Principal Technologist for Cloud-Edge Innovation
       institution: OpenNebula Systems
       place: Madrid, Spain
   email: jguijarro@opennebula.io

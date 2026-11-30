@@ -15,7 +15,7 @@ people:
 
 Cloud management platforms such as [OpenNebula](https://opennebula.io/) are essential for modern cloud infrastructures because they simplify the orchestration, deployment, and lifecycle management of complex services across multi-cloud and edge infrastructures. However, this may come with a downside: if the security does not come with the same degree of facilitation, end-users will experience its integration as more burdensome than it was on in-house deployments. This discrepancy has the unfavorable potential of broadening the gap between a quick deployment and a secure one, risking the launch of compromised services with escalating security consequences.
 To fill this gap, we decided to integrate TLSAssistant as an OpenNebula appliance. By delivering an automated TLS analysis and compliance engine via a standardized cloud appliance service, we remove deployment friction without compromising security posture.  However, integrating an isolated tool into a distributed cloud environment extends beyond wrapping it in a container; it requires a shift in its architectural paradigm. We needed to re-evaluate TLSAssistant's operational model within an environment dominated by long-lived (micro)services that spend most of their lifecycle idle, waiting for requests.  Moreover, prior to our contribution, neither the OpenNebula nor the [Virt8ra](https://opennebula.io/initiatives/virt8ra/) ecosystem had formally accommodated ephemeral, on-demand appliances, making this integration a pioneering effort in its field.
-Beyond solving an engineering challenge, this work significantly enhances the developer experience. By streamlining access to advanced TLS analysis, this integration eliminates usability friction, accelerating the adoption of critical security and compliance tooling across cloud platforms. 
+Beyond solving an engineering challenge, this work significantly enhances the developer experience. By streamlining access to advanced TLS analysis, this integration eliminates usability friction, accelerating the adoption of critical security and compliance tooling across cloud platforms.
 
 {% include toc.md %}
 
@@ -65,6 +65,7 @@ As an example: `TARGET_URL = "M|text|URL or IP (and port) to scan||fbk.eu”`
 Once the VM initializes, it triggers the containerized scan using the supplied contextualization variables to configure execution flags. Upon completion, the container generates a PDF report which would then be stored in a mounted volume on the appliance’s filesystem. We therefore needed to find a way to deliver this report to the end-user. Since users lack direct filesystem access to the appliance and relying on SSH for manual retrieval would result in poor user experience, a more integrated delivery mechanism was required.
 
 We evaluated several architectural patterns for report retrieval, including:
+
 - **Native Persistent Datablocks**: The appliance mounts a persistent storage block, writes the report, and detaches. While feasible, this provides a poor UX as the user must manually manage disks and secondary VMs to view files.
 - **Object Storage via OneGate**: The results are pushed to an S3-compatible bucket, after which the appliance uses [OneGate](https://docs.opennebula.io/7.4/product/operation_references/opennebula_services_configuration/onegate/) to update its USER_TEMPLATE with a pre-signed URL.
 - **Shared Network Filesystem**: Reports are written to a centralized webserver via a shared network. Similar to the S3 approach, this uses OneGate for metadata transmission but relies either on a private web server for hosting or external hosting infrastructure.
@@ -101,6 +102,7 @@ To address this, we submitted the pull request `#7742`[^8]. The fix involves int
 Prior to our contribution, neither the OpenNebula nor the Virt8ra ecosystem had formally accommodated ephemeral, on-demand appliances, making this integration a pioneering effort in its field. Transitioning from an autonomous tool to a cloud-based solution requires new paradigms, standardization, and significant effort. By introducing a use case for these short-lived, task-specific appliances and defining a dependable model for report distribution via automated S3 uploads, we believe our work helps lay a solid framework for future standardization.
 
 ## References
+
 [^1]: [https://github.com/OpenNebula/marketplace-community/blob/master/docs/AUTOMATIC_APPLIANCE_GUIDE.md](https://github.com/OpenNebula/marketplace-community/blob/master/docs/AUTOMATIC_APPLIANCE_GUIDE.md)
 [^2]: [https://github.com/OpenNebula/marketplace-community/blob/master/docs/automatic-appliance-tutorial/generate-docker-appliance.sh](https://github.com/OpenNebula/marketplace-community/blob/master/docs/automatic-appliance-tutorial/generate-docker-appliance.sh)
 [^3]: [https://github.com/OpenNebula/one-apps](https://github.com/OpenNebula/one-apps)
