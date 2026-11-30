@@ -9,6 +9,10 @@ permalink: /events/CITA2027/
 <p>Co-located with the <a href="https://itasec.it/">Joint National Conference on Cybersecurity</a> (ITASEC27).</p>
 </blockquote>
 
+<blockquote>
+<p><strong>📢 Deadline extended:</strong> the paper submission deadline has been extended to <strong>December 6, 2026</strong>.</p>
+</blockquote>
+
 # Overview
 
 Identity Management (IdM) solutions control who can access what, in companies and in public administrations, including complex digital ecosystems and critical infrastructures. Getting their security right matters in practice, and it is also crucial for regulations such as NIS2, CRA, and DORA, which require organizations to manage risk, control access, and continuously assess their security posture. Under a Zero Trust approach no identity is trusted by default, whether it belongs to a human, a machine, or a third-party component in the supply chain. This means IdM deployments cannot just be checked once: they need to be tested and verified on an ongoing basis. In practice, though, vulnerability assessment, security testing, and compliance checks are usually handled as separate activities, with little integration into a single, repeatable process aligned with NIS2 and based on real-world Best Current Practices.
@@ -32,7 +36,7 @@ Topics of interest include, but are not limited to:
 
 | Milestone | Date |
 |---|---|
-| Paper submission deadline | November 30, 2026 |
+| Paper submission deadline | <s>November 30, 2026</s> **December 6, 2026** (extended) |
 | Notification of acceptance | December 15, 2026 |
 | Final paper submission | January 10, 2027 |
 | Workshop date | February 8, 2027 |
