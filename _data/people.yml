@@ -176,6 +176,10 @@
   name: Andreas
   surname: Heider-Aviet
 
+- id: AnhDuyTran
+  name: Anh-Duy
+  surname: Tran
+
 - id: AnnibalePanichella
   name: Annibale
   surname: Panichella
@@ -636,6 +640,10 @@
   name: Jerry
   surname: Den Hartog
 
+- id: JonahBellemans
+  name: Jonah
+  surname: Bellemans
+
 - id: JordiGuijarro
   name: Jordi
   surname: Guijarro
@@ -664,6 +672,10 @@
   name: Laura
   surname: Cristiano
   email: l.cristiano@fbk.eu
+
+- id: LaurensSion
+  name: Laurens
+  surname: Sion
 
 - id: LauraPiva
   name: Laura

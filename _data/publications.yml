@@ -2406,6 +2406,25 @@
   doi: 10.1007/978-3-032-06155-3_1
 
 ## 2026
+- id: COSE2026
+  id_iris: 374307
+  title: "SoK: A quality model for threat modeling methods and tools"
+  authors:
+    - DimitriVanLanduyt
+    - StefVerreydt
+    - MarioRaciti
+    - JonahBellemans
+    - AnhDuyTran
+    - MajidMollaeefar
+    - LaurensSion
+    - SilvioRanise
+    - GiampaoloBella
+  abstract: >
+    Threat modeling refers to the proactive and systematic evaluation of threats and risks at the level of software architecture and design and is considered an essential part of secure software engineering. Recent automation efforts, particularly those involving Large-Language Models (llms), show significant promise for improving the overall cost-effectiveness, efficiency, and thus practical feasibility of these activities. Partly because of these developments, and partly due to a growing diversity in threat modeling methods and tools, there is a current lack of clarity on what the targeted qualities of threat modeling efforts should be. In this SoK paper, we address this gap by outlining the different evaluation approaches, criteria, and metrics that have been applied in academic literature to evaluate threat modeling methods, frameworks, and tools. We identify and survey 29 empirical studies with particular attention to their empirical approach. From this synthesis, we construct a quality model for threat modeling, a taxonomy that integrates the diverse quality factors and dimensions into a standalone and hierarchical knowledge structure. The quality model is validated through a comprehensive gap analysis applied to (i) the threat modeling manifesto, and (ii) a validation set of 12 scientific studies published more recently. Based on our overall findings and results, we finally reflect on the future role of llm automation in threat modeling and emphasize the urgent need for published and verified application cases, common empirical benchmarks, and normative threat modeling datasets.
+  destination: COSE
+  year: 2026
+  doi: 10.1016/j.cose.2026.105179
+
 - id: JISA2026
   id_iris: 371107
   title: "Benchmarking the effectiveness of multi-agent LLMs in collaborative privacy threat modeling with LINDDUN GO"
