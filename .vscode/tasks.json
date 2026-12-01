@@ -1,0 +1,14 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Website: Stop Live Preview",
+            "type": "shell",
+            "command": "docker compose down && exit",
+            "problemMatcher": [],
+            "presentation": {
+                "close": true
+            }
+        }
+    ]
+}
