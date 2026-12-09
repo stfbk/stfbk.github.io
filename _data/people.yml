@@ -698,6 +698,11 @@
   name: Leonardo
   surname: Xompero
 
+- id: LeopoldoPedron
+  name: Leopoldo
+  surname: Pedron
+  usernameFBK: lpedron
+
 - id: LiviaMarini
   name: Livia
   surname: Marini

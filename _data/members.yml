@@ -88,6 +88,13 @@ current:
       yearFrom: 2026
       yearTo: 2026
 
+    - personId: LeopoldoPedron
+      type: B
+      topic: Security and Privacy Analysis of Remote HSM Architectures for European Digital Identity Wallets
+      institution: University of Trento
+      yearFrom: 2026
+      yearTo: 2027
+
   junior:
 
 former:
