@@ -1154,6 +1154,17 @@
   year: 2026
   institution: University of Trento
 
+- id: HabibKazemi_M
+  title: "Face Swapping Detection Using Multimodal LLMs: A Prompt Space Analysis in Zero-Shot and Few-Shot Regimes"
+  type: M
+  author: HabibKazemi
+  supervisor: SamueleSalti
+  co-supervisor:
+    - CeciliaPasquini
+    - RiccardoZiglio
+  year: 2026
+  institution: University of Bologna
+
 - id: LorenzoStella_B
   title: "A Semi-Automatic Methodology for Deriving Security Tests from Specifications: The Italian Digital Identity Wallet Use Case"
   type: B
