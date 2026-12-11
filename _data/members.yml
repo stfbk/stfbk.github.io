@@ -39,13 +39,6 @@ current:
       yearFrom: 2025
       yearTo: 2026
 
-    - personId: FrancescoBrunelli
-      type: B
-      topic: Analysis of security and privacy issues in AI and GenAI models
-      institution: University of Trento
-      yearFrom: 2026
-      yearTo: 2026
-
     - personId: StefanoMurtas
       type: M
       topic: Investigation of Phishing in Digital Identity Contects
@@ -565,6 +558,9 @@ former:
 
     - personId: GiovannaGagliardo
       thesisId: GiovannaGagliardo_B
+
+    - personId: FrancescoBrunelli
+      thesisId: FrancescoBrunelli_B
 
   junior:
     - personId: YuriTomasini

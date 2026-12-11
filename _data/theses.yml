@@ -1133,6 +1133,19 @@
   year: 2026
   institution: University of Trento
 
+- id: FrancescoBrunelli_B
+  title: "Guardrails for EU AI Act Compliance: A Qualitative and Empirical Study"
+  type: B
+  author: FrancescoBrunelli
+  supervisor: SilvioRanise
+  co-supervisor:
+    - EleonoraMarchesini
+    - RobertoCarbone
+    - LiviaMarini
+    - LucaPiras
+  year: 2026
+  institution: University of Trento
+
 - id: GiovannaGagliardo_B
   title: "Verifica unica, doppia conformità: un caso di studio tra direttiva NIS2 e regolamento italiano sulla sicurezza del cloud"
   type: B
