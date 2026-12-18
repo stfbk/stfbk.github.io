@@ -1,0 +1,56 @@
+---
+title: 5th International Workshop on Trends in Digital Identity (TDI 2027)
+subtitle: June 21, 2027 · Edinburgh, United Kingdom
+menubar: TDI2027
+permalink: /events/TDI2027/
+#image: /assets/areas/events/TDI2027/tdi2027.jpg
+
+---
+
+<!--<img class="image-centered" src="/assets/areas/events/TDI2026/tdi2026.jpg" />-->
+
+<div class="notification is-primary is-light">
+  <p>The workshop is co-located with the <b>12th OAuth Security Workshop</b> (<a href="https://oauth.secworkshop.events/osw2027"><b>OSW 2027</b></a>).</p>  
+</div>
+
+# Recent News
+
+- **XX/XX/2026**: The website is online.
+
+# Overview
+
+Digital identity is increasingly recognized as a fundamental building block in the development and deployment of digital infrastructures and services across a wide range of sectors, including e-commerce, e-government, healthcare, and finance. As the adoption of digital technologies accelerates, the need for secure and reliable identity management solutions grows significantly and becomes the cornerstone of other security services, such as access control. However, this increased demand presents numerous challenges, including technical issues like security, interoperability, and usability, as well as legal and regulatory concerns related to data protection, privacy, and compliance.
+
+To effectively address these challenges, collaboration among researchers and practitioners from various fields is essential. This workshop seeks to bring together representatives from academia, research institutions, industry, public administrations, and standardization bodies to discuss the evolving landscape of digital identity management. The objective is to drive a transformation process that ensures security guarantees, robust data protection, compliance, and a foundation of trust in digital services. By fostering these discussions, the workshop provides a unique opportunity for interdisciplinary collaboration, with the aim of shaping the future of digital identity.
+
+# Format
+
+The workshop will feature a dynamic format, combining talks and presentations of scientific contributions, all selected through open calls. This structure ensures a diverse and enriching experience, integrating a broad range of perspectives with the latest research findings to foster a comprehensive understanding of current challenges and innovations in the field.
+
+Further details on the open calls are available in the respective pages ([call for papers](call-for-papers), [call for talks](call-for-talks)).
+
+# Important Dates
+
+{% include_relative includes/important-dates.md %}
+
+<div class="columns mt-4">
+  <div class="column is-12-desktop is-12-tablet">
+    <h1>Organized by</h1>
+    <div class="columns mt-2 is-multiline">
+      <div class="column is-4-desktop is-4-tablet">
+        <a class="no-decoration" href="https://cs.fbk.eu/">
+          <div class="card sponsor">
+            <div class="card-image">
+              <figure class="image">
+                <img src="/assets/images/institutional/CS_regular.png" width="200px" />
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-4">Fondazione Bruno Kessler</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
