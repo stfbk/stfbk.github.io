@@ -2,6 +2,6 @@ All deadlines are 11:59 PM [Anywhere on Earth](https://www.worldtimeserver.com/t
 
 | Milestone                     | Deadline                |
 | ----------------------------- | ----------------------- |
-| **Talk Submission**           | February 15, 2027       |
+| **Talk Submission**           | March 1, 2027           |
 | **Notification to Authors**   | April 21, 2027          |
 | **Workshop**                  | June 21, 2027           |
