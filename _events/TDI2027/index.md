@@ -3,11 +3,11 @@ title: 5th International Workshop on Trends in Digital Identity (TDI 2027)
 subtitle: June 21, 2027 · Edinburgh, United Kingdom
 menubar: TDI2027
 permalink: /events/TDI2027/
-#image: /assets/areas/events/TDI2027/tdi2027.jpg
+image: /assets/areas/events/TDI2027/tdi2027.jpg
 
 ---
 
-<!--<img class="image-centered" src="/assets/areas/events/TDI2026/tdi2026.jpg" />-->
+<img class="image-centered" src="/assets/areas/events/TDI2027/tdi2027.jpg" />
 
 <div class="notification is-primary is-light">
   <p>The workshop is co-located with the <b>12th OAuth Security Workshop</b> (<a href="https://oauth.secworkshop.events/osw2027"><b>OSW 2027</b></a>).</p>  
@@ -15,7 +15,7 @@ permalink: /events/TDI2027/
 
 # Recent News
 
-- **XX/XX/2026**: The website is online.
+- **28/12/2026**: The website is online.
 
 # Overview
 
@@ -35,18 +35,32 @@ Further details on the open calls are available in the respective pages ([call f
 
 <div class="columns mt-4">
   <div class="column is-12-desktop is-12-tablet">
-    <h1>Organized by</h1>
+    <h1>Hosted by</h1>
     <div class="columns mt-2 is-multiline">
       <div class="column is-4-desktop is-4-tablet">
-        <a class="no-decoration" href="https://cs.fbk.eu/">
+        <a class="no-decoration" href="https://coetrust.com/">
           <div class="card sponsor">
             <div class="card-image">
               <figure class="image">
-                <img src="/assets/images/institutional/CS_regular.png" width="200px" />
+                <img src="/assets/areas/events/TDI2027/logo_digital_trust_coe.png" width="200px" />
               </figure>
             </div>
             <div class="card-content">
-              <p class="title is-4">Fondazione Bruno Kessler</p>
+              <p class="title is-4">Digital Trust Centre of Excellence</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="column is-4-desktop is-4-tablet">
+        <a class="no-decoration" href="https://www.napier.ac.uk/">
+          <div class="card sponsor">
+            <div class="card-image">
+              <figure class="image">
+                <img src="/assets/areas/events/TDI2027/logo_napier.png" width="200px" />
+              </figure>
+            </div>
+            <div class="card-content">
+              <p class="title is-4">Edinburgh Napier University</p>
             </div>
           </div>
         </a>
