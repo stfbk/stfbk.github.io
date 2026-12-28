@@ -236,6 +236,14 @@
   endDate: "2027-02-08"
   url: /events/CITA2027
 
+- id: TDI2027
+  name: 5th International Workshop on Trends in Digital Identity
+  acronym: TDI 2027
+  startDate: "2027-06-21"
+  endDate: "2027-06-21"
+  description: The workshop seeks to bring together representatives from academia, research institutions, industry, public administrations, and standardization bodies to discuss the evolving landscape of digital identity management.
+  url: /events/TDI2027
+
 - id: SSR2027
   name: Security Standardisation Research Conference 2027
   acronym: SSR 2027
